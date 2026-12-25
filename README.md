@@ -1,56 +1,22 @@
-# Hi there 👋 I'm Augustine Asimhi
+# Hi, I'm Augustine Asimhi 👋
 
-🎓 I'm currently studying **Applied Computer Science**, with a focus on **Software Development**. I enjoy building exciting projects, learning new technologies, and turning ideas into working solutions.
+I'm a software engineer based in Belgium. I build backend services with **Java and Spring Boot** and full-stack applications with **Python and TypeScript**. I graduated from UCLL with a bachelor's degree in Applied Computer Science, specialising in software development.
 
----
+I've worked on a desktop app that streams live EEG signals, a 3D tool for exploring how people associate words with brands, and a service catalogue for telecom teams.
 
-## 🚀 About Me
+## Projects
 
-- 💻 Passionate about coding and solving real-world problems  
-- ☁️ Skilled in Azure Cloud Development and DevOps practices  
-- 🤖 Exploring the intersection of software and IoT  
-- 🌱 Currently learning more about cloud technologies and CI/CD pipelines  
-- 🔧 Tech tinkerer and Linux enthusiast  
-- 💬 Always happy to chat about development, design patterns, or side projects!
+| Project | What to look for |
+| --- | --- |
+| [Event-driven social platform](https://github.com/Austyne/social-media-app-with-microservice) | Four Spring Boot services exchange events through RabbitMQ. When a friendship ends, [the feed keeps tagged posts visible](https://github.com/Austyne/social-media-app-with-microservice/blob/main/feed-service/src/main/java/com/be/feedservice/domain/FeedService.java#L97). |
+| [Campus Event Manager](https://github.com/Austyne/Event-manager-app-with-DDD) | A Java 21 backend for scheduling campus events. See how [creating an event also reserves a room](https://github.com/Austyne/Event-manager-app-with-DDD/blob/main/src/main/java/com/campus/eventmanager/catalog/event/application/service/impl/EventServiceCommandImpl.java#L96) in one transaction. |
+| [Recall](https://github.com/Austyne/events-photo-mobileapp-frontend) | I built both the [React Native app](https://github.com/Austyne/events-photo-mobileapp-frontend/blob/main/app/camera-test.tsx#L70) and the [Spring Boot API](https://github.com/Austyne/events-photo-mobileapp-backend) so guests can share photos in one event album. |
+| [Bluedit](https://github.com/Austyne/Bluedit-frontend) | A Next.js community forum. A [recursive React component](https://github.com/Austyne/Bluedit-frontend/blob/main/pages/posts/%5Bid%5D.tsx#L254) displays nested replies and keeps a separate draft for each comment. |
 
----
+## Language and AI projects
 
-## 🛠️ Tech Stack
+In [Summary-AI](https://github.com/Austyne/Summary-AI), I worked on summarising documents that are too long to fit into one model input. In [MovieBot](https://github.com/Austyne/Movie-recommending-chatbot), we combined natural language processing with movie recommendations from TMDb.
 
-**Languages:**  
-JavaScript | TypeScript | Python | Java | SQL
+## Get in touch
 
-**Frameworks & Libraries:**  
-React | Node.js | Spring Boot | Bootstrap
-
-**Tools & Platforms:**  
-Docker | Git | Azure | Linux | VS Code
-
-**DevOps & Cloud:**  
-CI/CD | Azure DevOps | GitHub Actions | Containerization
-
-**Areas of Interest:**  
-Cloud Computing | DevOps | IoT | AI and Machine Learning | Software Architecture | Open Source
-
----
-
-## ✨ Featured Project
-
-### 🎬 [Movie Recommendation Chatbot](https://github.com/HamzaSadiogluUCLL/AdvancedAISemesterProject.git)
-A conversational movie recommendation system built with **Python** and **Natural Language Processing**. It helps users discover new movies based on their preferences in a chat-like experience.
-
----
-
-## 📈 GitHub Stats
-
-![Augustine's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Austyne&show_icons=true&theme=radical)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Austyne&layout=compact&theme=radical)
-
----
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/augustine-asimhi-388848355/)  
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:augustineasimhi1@gmail.com)
-
----
+[LinkedIn](https://www.linkedin.com/in/augustine-asimhi-388848355/) · [Email](mailto:augustineasimhi1@gmail.com)
