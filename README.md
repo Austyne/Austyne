@@ -1,8 +1,8 @@
 # Hi, I'm Augustine Asimhi 👋
 
-I build apps that make my life easier and help me get everyday tasks done.
+I build apps to make everyday tasks a little easier. I built [Recall](https://github.com/Austyne/events-photo-mobileapp-frontend) so everyone at an event can share photos in one album. I also worked on [MovieBot](https://github.com/Austyne/Movie-recommending-chatbot) to help people pick what to watch next.
 
-I've worked on a desktop app that streams live EEG signals, a 3D tool for exploring how people associate words with brands, and a service catalogue for telecom teams.
+At work, I've helped build a desktop app that streams live EEG signals, a 3D tool for exploring how people associate words with brands, and a service catalogue for telecom teams.
 
 ## Projects
 
