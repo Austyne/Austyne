@@ -1,6 +1,6 @@
 # Hi, I'm Augustine Asimhi 👋
 
-I'm a software engineer based in Belgium. I build backend services with **Java and Spring Boot** and full-stack applications with **Python and TypeScript**. I graduated from UCLL with a bachelor's degree in Applied Computer Science, specialising in software development.
+I'm a developer.
 
 I've worked on a desktop app that streams live EEG signals, a 3D tool for exploring how people associate words with brands, and a service catalogue for telecom teams.
 
