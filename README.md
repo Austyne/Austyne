@@ -1,6 +1,6 @@
 # Hi, I'm Augustine Asimhi 👋
 
-I'm a developer.
+I build apps that make my life easier and help me get everyday tasks done.
 
 I've worked on a desktop app that streams live EEG signals, a 3D tool for exploring how people associate words with brands, and a service catalogue for telecom teams.
 
